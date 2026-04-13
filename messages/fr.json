@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "startups": "Startups",
+    "rounds": "Tours",
+    "sectors": "Secteurs",
+    "investors": "Investisseurs",
+    "ipos": "IPOs"
+  },
+  "hero": {
+    "title": "Le Tableau de Bord des Signaux Startup",
+    "subtitle": "Données de financement gratuites, valorisations et signaux pour l'écosystème startup.",
+    "cta": "Explorer les Tours de Financement"
+  },
+  "filter": {
+    "series": "Série",
+    "sector": "Secteur",
+    "sort": "Trier par",
+    "all": "Tous",
+    "amount": "Montant",
+    "date": "Date"
+  },
+  "card": {
+    "raised": "Levé",
+    "valuation": "Valorisation",
+    "lead": "Investisseur principal",
+    "investors": "Investisseurs",
+    "signal": "Signal",
+    "viewDetail": "Voir les Détails"
+  },
+  "section": {
+    "recentRounds": "Grands Tours Récents",
+    "sectorBreakdown": "Répartition du Financement par Secteur",
+    "topInvestors": "Principaux Investisseurs",
+    "ipoTracker": "Suivi des IPOs",
+    "unicorns": "Suivi des Licornes",
+    "allStartups": "Tous les Événements de Financement"
+  },
+  "signal": {
+    "hot": "Chaud",
+    "watch": "Surveiller",
+    "early": "Précoce"
+  },
+  "badge": {
+    "unicorn": "Licorne",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "Visiteurs aujourd'hui: {count}",
+    "visitors_total": "Total visiteurs: {count}",
+    "tagline": "Tableau de bord gratuit des données de financement et signaux startups."
+  },
+  "page": {
+    "startups": {
+      "title": "Événements de Financement des Startups",
+      "description": "Parcourez tous les tours de financement, triés par montant, date ou secteur."
+    },
+    "sectors": {
+      "title": "Secteurs",
+      "description": "Explorez le financement des startups par secteur pour 2024-2025."
+    },
+    "investors": {
+      "title": "Principaux Investisseurs",
+      "description": "Principales sociétés de capital-risque et leurs portefeuilles 2024."
+    },
+    "ipos": {
+      "title": "Suivi des IPOs",
+      "description": "IPOs 2024-2025 et offres publiques à venir."
+    }
+  },
+  "kpi": {
+    "totalRounds": "Total des Tours Ce Mois",
+    "avgRoundSize": "Taille Moyenne des Tours",
+    "topSector": "Secteur Principal",
+    "unicorns": "Licornes Actives"
+  }
+}

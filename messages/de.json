@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "startups": "Startups",
+    "rounds": "Runden",
+    "sectors": "Sektoren",
+    "investors": "Investoren",
+    "ipos": "IPOs"
+  },
+  "hero": {
+    "title": "Das Startup-Signal-Dashboard",
+    "subtitle": "Kostenlose Finanzierungsdaten, Bewertungen und Signale für das Startup-Ökosystem.",
+    "cta": "Finanzierungsrunden erkunden"
+  },
+  "filter": {
+    "series": "Serie",
+    "sector": "Sektor",
+    "sort": "Sortieren nach",
+    "all": "Alle",
+    "amount": "Betrag",
+    "date": "Datum"
+  },
+  "card": {
+    "raised": "Eingeworben",
+    "valuation": "Bewertung",
+    "lead": "Lead-Investor",
+    "investors": "Investoren",
+    "signal": "Signal",
+    "viewDetail": "Details anzeigen"
+  },
+  "section": {
+    "recentRounds": "Aktuelle Großrunden",
+    "sectorBreakdown": "Finanzierung nach Sektor",
+    "topInvestors": "Top-Investoren",
+    "ipoTracker": "IPO-Tracker",
+    "unicorns": "Einhorn-Tracker",
+    "allStartups": "Alle Finanzierungsereignisse"
+  },
+  "signal": {
+    "hot": "Heiß",
+    "watch": "Beobachten",
+    "early": "Früh"
+  },
+  "badge": {
+    "unicorn": "Einhorn",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "Besucher heute: {count}",
+    "visitors_total": "Besucher gesamt: {count}",
+    "tagline": "Kostenloses Dashboard für Startup-Finanzierungsdaten und -signale."
+  },
+  "page": {
+    "startups": {
+      "title": "Startup-Finanzierungsereignisse",
+      "description": "Durchsuchen Sie alle Finanzierungsrunden, sortiert nach Betrag, Datum oder Sektor."
+    },
+    "sectors": {
+      "title": "Sektoren",
+      "description": "Erkunden Sie Startup-Finanzierungen nach Sektor für 2024-2025."
+    },
+    "investors": {
+      "title": "Top-Investoren",
+      "description": "Führende Venture-Capital-Firmen und ihre Portfolios 2024."
+    },
+    "ipos": {
+      "title": "IPO-Tracker",
+      "description": "IPOs 2024-2025 und bevorstehende Börsengänge."
+    }
+  },
+  "kpi": {
+    "totalRounds": "Gesamtrunden diesen Monat",
+    "avgRoundSize": "Durchschnittliche Rundengröße",
+    "topSector": "Top-Sektor",
+    "unicorns": "Aktive Einhörner"
+  }
+}

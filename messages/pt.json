@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Início",
+    "startups": "Startups",
+    "rounds": "Rodadas",
+    "sectors": "Setores",
+    "investors": "Investidores",
+    "ipos": "IPOs"
+  },
+  "hero": {
+    "title": "O Painel de Sinais de Startups",
+    "subtitle": "Dados gratuitos de financiamento, valuations e sinais do ecossistema startup.",
+    "cta": "Explorar Rodadas de Financiamento"
+  },
+  "filter": {
+    "series": "Série",
+    "sector": "Setor",
+    "sort": "Ordenar por",
+    "all": "Todos",
+    "amount": "Valor",
+    "date": "Data"
+  },
+  "card": {
+    "raised": "Captado",
+    "valuation": "Valuation",
+    "lead": "Investidor líder",
+    "investors": "Investidores",
+    "signal": "Sinal",
+    "viewDetail": "Ver Detalhes"
+  },
+  "section": {
+    "recentRounds": "Grandes Rodadas Recentes",
+    "sectorBreakdown": "Financiamento por Setor",
+    "topInvestors": "Principais Investidores",
+    "ipoTracker": "Rastreador de IPOs",
+    "unicorns": "Rastreador de Unicórnios",
+    "allStartups": "Todos os Eventos de Financiamento"
+  },
+  "signal": {
+    "hot": "Quente",
+    "watch": "Observar",
+    "early": "Inicial"
+  },
+  "badge": {
+    "unicorn": "Unicórnio",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "Visitantes hoje: {count}",
+    "visitors_total": "Total de visitantes: {count}",
+    "tagline": "Painel gratuito de dados de financiamento e sinais de startups."
+  },
+  "page": {
+    "startups": {
+      "title": "Eventos de Financiamento de Startups",
+      "description": "Navegue por todas as rodadas de financiamento, ordenadas por valor, data ou setor."
+    },
+    "sectors": {
+      "title": "Setores",
+      "description": "Explore o financiamento de startups por setor em 2024-2025."
+    },
+    "investors": {
+      "title": "Principais Investidores",
+      "description": "Principais firmas de venture capital e seus portfólios de 2024."
+    },
+    "ipos": {
+      "title": "Rastreador de IPOs",
+      "description": "IPOs 2024-2025 e próximas ofertas públicas."
+    }
+  },
+  "kpi": {
+    "totalRounds": "Total de Rodadas Este Mês",
+    "avgRoundSize": "Tamanho Médio da Rodada",
+    "topSector": "Setor Principal",
+    "unicorns": "Unicórnios Ativos"
+  }
+}

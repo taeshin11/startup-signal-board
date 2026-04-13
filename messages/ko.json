@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "홈",
+    "startups": "스타트업",
+    "rounds": "투자 라운드",
+    "sectors": "섹터",
+    "investors": "투자자",
+    "ipos": "IPO"
+  },
+  "hero": {
+    "title": "스타트업 시그널 대시보드",
+    "subtitle": "스타트업 생태계의 무료 펀딩 데이터, 밸류에이션 및 신호.",
+    "cta": "투자 라운드 탐색"
+  },
+  "filter": {
+    "series": "시리즈",
+    "sector": "섹터",
+    "sort": "정렬 기준",
+    "all": "전체",
+    "amount": "금액",
+    "date": "날짜"
+  },
+  "card": {
+    "raised": "조달 금액",
+    "valuation": "기업 가치",
+    "lead": "리드 투자자",
+    "investors": "투자자",
+    "signal": "시그널",
+    "viewDetail": "상세 보기"
+  },
+  "section": {
+    "recentRounds": "최근 대형 라운드",
+    "sectorBreakdown": "섹터별 펀딩 현황",
+    "topInvestors": "주요 투자자",
+    "ipoTracker": "IPO 트래커",
+    "unicorns": "유니콘 트래커",
+    "allStartups": "모든 펀딩 이벤트"
+  },
+  "signal": {
+    "hot": "핫",
+    "watch": "주목",
+    "early": "얼리"
+  },
+  "badge": {
+    "unicorn": "유니콘",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "오늘 방문자: {count}",
+    "visitors_total": "총 방문자: {count}",
+    "tagline": "무료 스타트업 펀딩 데이터 및 신호 대시보드."
+  },
+  "page": {
+    "startups": {
+      "title": "스타트업 펀딩 이벤트",
+      "description": "금액, 날짜 또는 섹터별로 정렬된 모든 투자 라운드를 탐색하세요."
+    },
+    "sectors": {
+      "title": "섹터",
+      "description": "2024-2025년 섹터별 스타트업 펀딩 탐색."
+    },
+    "investors": {
+      "title": "주요 투자자",
+      "description": "선도적인 벤처 캐피탈 회사와 2024년 포트폴리오."
+    },
+    "ipos": {
+      "title": "IPO 트래커",
+      "description": "2024-2025년 IPO 및 예정된 공개 상장."
+    }
+  },
+  "kpi": {
+    "totalRounds": "이번 달 총 라운드",
+    "avgRoundSize": "평균 라운드 규모",
+    "topSector": "최고 섹터",
+    "unicorns": "활성 유니콘"
+  }
+}

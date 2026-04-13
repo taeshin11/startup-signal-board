@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ai-ml",
+    "name": "AI/ML",
+    "slug": "ai-ml",
+    "description": "Artificial intelligence and machine learning startups building foundation models, AI applications, and ML infrastructure.",
+    "totalFunding2024": 28500,
+    "dealCount": 245,
+    "topStartups": ["openai", "xai", "anthropic", "scale-ai", "mistral"],
+    "color": "#9333ea",
+    "icon": "🤖"
+  },
+  {
+    "id": "fintech",
+    "name": "Fintech",
+    "slug": "fintech",
+    "description": "Financial technology companies disrupting payments, banking, insurance, and wealth management.",
+    "totalFunding2024": 12800,
+    "dealCount": 180,
+    "topStartups": ["stripe", "klarna", "chime", "ramp", "brex"],
+    "color": "#3b82f6",
+    "icon": "💰"
+  },
+  {
+    "id": "climate-energy",
+    "name": "Climate/Energy",
+    "slug": "climate-energy",
+    "description": "Clean energy, climate tech, and sustainability startups working to decarbonize the global economy.",
+    "totalFunding2024": 18200,
+    "dealCount": 120,
+    "topStartups": ["commonwealth-fusion", "h2-green-steel", "northvolt", "form-energy", "tae-technologies"],
+    "color": "#22c55e",
+    "icon": "🌱"
+  },
+  {
+    "id": "defense-tech",
+    "name": "Defense Tech",
+    "slug": "defense-tech",
+    "description": "Defense technology startups building autonomous systems, drones, and AI-powered military solutions.",
+    "totalFunding2024": 8500,
+    "dealCount": 65,
+    "topStartups": ["anduril", "shield-ai", "joby-aviation", "relativity-space"],
+    "color": "#ef4444",
+    "icon": "🛡️"
+  },
+  {
+    "id": "health",
+    "name": "Health",
+    "slug": "health",
+    "description": "Healthcare and biotech startups applying AI and genomics to improve diagnosis, treatment, and patient outcomes.",
+    "totalFunding2024": 9600,
+    "dealCount": 155,
+    "topStartups": ["tempus-ai", "grail", "recursion-pharma", "nuvation-bio", "hims-hers"],
+    "color": "#06b6d4",
+    "icon": "🏥"
+  },
+  {
+    "id": "consumer-saas",
+    "name": "Consumer/SaaS",
+    "slug": "consumer-saas",
+    "description": "Software-as-a-service and consumer platforms building tools for developers, designers, and enterprises.",
+    "totalFunding2024": 15400,
+    "dealCount": 210,
+    "topStartups": ["databricks", "figma", "wiz", "rippling", "notion"],
+    "color": "#f59e0b",
+    "icon": "💻"
+  }
+]

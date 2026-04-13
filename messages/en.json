@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Home",
+    "startups": "Startups",
+    "rounds": "Rounds",
+    "sectors": "Sectors",
+    "investors": "Investors",
+    "ipos": "IPOs"
+  },
+  "hero": {
+    "title": "The Startup Signal Dashboard",
+    "subtitle": "Free funding data, valuations & signals for the startup ecosystem.",
+    "cta": "Explore Funding Rounds"
+  },
+  "filter": {
+    "series": "Series",
+    "sector": "Sector",
+    "sort": "Sort by",
+    "all": "All",
+    "amount": "Amount",
+    "date": "Date"
+  },
+  "card": {
+    "raised": "Raised",
+    "valuation": "Valuation",
+    "lead": "Lead investor",
+    "investors": "Investors",
+    "signal": "Signal",
+    "viewDetail": "View Details"
+  },
+  "section": {
+    "recentRounds": "Recent Big Rounds",
+    "sectorBreakdown": "Sector Funding Breakdown",
+    "topInvestors": "Top Investors",
+    "ipoTracker": "IPO Tracker",
+    "unicorns": "Unicorn Tracker",
+    "allStartups": "All Funding Events"
+  },
+  "signal": {
+    "hot": "Hot",
+    "watch": "Watch",
+    "early": "Early"
+  },
+  "badge": {
+    "unicorn": "Unicorn",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "Visitors today: {count}",
+    "visitors_total": "Total visitors: {count}",
+    "tagline": "Free startup funding data and signals dashboard."
+  },
+  "page": {
+    "startups": {
+      "title": "Startup Funding Events",
+      "description": "Browse all funding rounds, sorted by amount, date, or sector."
+    },
+    "sectors": {
+      "title": "Sectors",
+      "description": "Explore startup funding by sector for 2024-2025."
+    },
+    "investors": {
+      "title": "Top Investors",
+      "description": "Leading venture capital firms and their 2024 portfolios."
+    },
+    "ipos": {
+      "title": "IPO Tracker",
+      "description": "2024-2025 IPOs and upcoming public offerings."
+    }
+  },
+  "kpi": {
+    "totalRounds": "Total Rounds This Month",
+    "avgRoundSize": "Avg Round Size",
+    "topSector": "Top Sector",
+    "unicorns": "Active Unicorns"
+  }
+}

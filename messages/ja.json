@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "startups": "スタートアップ",
+    "rounds": "ラウンド",
+    "sectors": "セクター",
+    "investors": "投資家",
+    "ipos": "IPO"
+  },
+  "hero": {
+    "title": "スタートアップシグナルダッシュボード",
+    "subtitle": "スタートアップエコシステムの無料資金調達データ、バリュエーション＆シグナル。",
+    "cta": "資金調達ラウンドを探る"
+  },
+  "filter": {
+    "series": "シリーズ",
+    "sector": "セクター",
+    "sort": "並び替え",
+    "all": "すべて",
+    "amount": "金額",
+    "date": "日付"
+  },
+  "card": {
+    "raised": "調達額",
+    "valuation": "評価額",
+    "lead": "リード投資家",
+    "investors": "投資家",
+    "signal": "シグナル",
+    "viewDetail": "詳細を見る"
+  },
+  "section": {
+    "recentRounds": "最近の大型ラウンド",
+    "sectorBreakdown": "セクター別資金調達",
+    "topInvestors": "トップ投資家",
+    "ipoTracker": "IPOトラッカー",
+    "unicorns": "ユニコーントラッカー",
+    "allStartups": "全資金調達イベント"
+  },
+  "signal": {
+    "hot": "ホット",
+    "watch": "注目",
+    "early": "アーリー"
+  },
+  "badge": {
+    "unicorn": "ユニコーン",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "本日の訪問者: {count}",
+    "visitors_total": "総訪問者: {count}",
+    "tagline": "無料スタートアップ資金調達データ＆シグナルダッシュボード。"
+  },
+  "page": {
+    "startups": {
+      "title": "スタートアップ資金調達イベント",
+      "description": "金額、日付、またはセクターで並び替えられた全ラウンドを閲覧。"
+    },
+    "sectors": {
+      "title": "セクター",
+      "description": "2024-2025年のセクター別スタートアップ資金調達を探る。"
+    },
+    "investors": {
+      "title": "トップ投資家",
+      "description": "主要ベンチャーキャピタルと2024年ポートフォリオ。"
+    },
+    "ipos": {
+      "title": "IPOトラッカー",
+      "description": "2024-2025年のIPOと予定されている公開。"
+    }
+  },
+  "kpi": {
+    "totalRounds": "今月の総ラウンド",
+    "avgRoundSize": "平均ラウンドサイズ",
+    "topSector": "トップセクター",
+    "unicorns": "アクティブユニコーン"
+  }
+}

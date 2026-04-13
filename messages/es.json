@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "startups": "Startups",
+    "rounds": "Rondas",
+    "sectors": "Sectores",
+    "investors": "Inversores",
+    "ipos": "IPOs"
+  },
+  "hero": {
+    "title": "El Panel de Señales de Startups",
+    "subtitle": "Datos de financiación, valuaciones y señales del ecosistema startup, gratis.",
+    "cta": "Explorar Rondas de Financiación"
+  },
+  "filter": {
+    "series": "Serie",
+    "sector": "Sector",
+    "sort": "Ordenar por",
+    "all": "Todos",
+    "amount": "Monto",
+    "date": "Fecha"
+  },
+  "card": {
+    "raised": "Recaudado",
+    "valuation": "Valoración",
+    "lead": "Inversor principal",
+    "investors": "Inversores",
+    "signal": "Señal",
+    "viewDetail": "Ver Detalles"
+  },
+  "section": {
+    "recentRounds": "Rondas Recientes Grandes",
+    "sectorBreakdown": "Financiación por Sector",
+    "topInvestors": "Principales Inversores",
+    "ipoTracker": "Rastreador de IPOs",
+    "unicorns": "Rastreador de Unicornios",
+    "allStartups": "Todos los Eventos de Financiación"
+  },
+  "signal": {
+    "hot": "Caliente",
+    "watch": "Vigilar",
+    "early": "Temprano"
+  },
+  "badge": {
+    "unicorn": "Unicornio",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "Visitantes hoy: {count}",
+    "visitors_total": "Total visitantes: {count}",
+    "tagline": "Panel gratuito de datos de financiación y señales de startups."
+  },
+  "page": {
+    "startups": {
+      "title": "Eventos de Financiación de Startups",
+      "description": "Explora todas las rondas de financiación, ordenadas por monto, fecha o sector."
+    },
+    "sectors": {
+      "title": "Sectores",
+      "description": "Explora la financiación de startups por sector en 2024-2025."
+    },
+    "investors": {
+      "title": "Principales Inversores",
+      "description": "Firmas de capital riesgo líderes y sus portafolios de 2024."
+    },
+    "ipos": {
+      "title": "Rastreador de IPOs",
+      "description": "IPOs 2024-2025 y próximas ofertas públicas."
+    }
+  },
+  "kpi": {
+    "totalRounds": "Total de Rondas Este Mes",
+    "avgRoundSize": "Tamaño Promedio de Ronda",
+    "topSector": "Sector Principal",
+    "unicorns": "Unicornios Activos"
+  }
+}

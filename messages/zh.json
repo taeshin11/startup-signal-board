@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "首页",
+    "startups": "初创公司",
+    "rounds": "融资轮次",
+    "sectors": "行业",
+    "investors": "投资者",
+    "ipos": "IPO"
+  },
+  "hero": {
+    "title": "初创企业信号仪表板",
+    "subtitle": "初创企业生态系统的免费融资数据、估值和信号。",
+    "cta": "探索融资轮次"
+  },
+  "filter": {
+    "series": "轮次",
+    "sector": "行业",
+    "sort": "排序",
+    "all": "全部",
+    "amount": "金额",
+    "date": "日期"
+  },
+  "card": {
+    "raised": "融资额",
+    "valuation": "估值",
+    "lead": "领投方",
+    "investors": "投资者",
+    "signal": "信号",
+    "viewDetail": "查看详情"
+  },
+  "section": {
+    "recentRounds": "近期大额融资",
+    "sectorBreakdown": "行业融资分布",
+    "topInvestors": "顶级投资者",
+    "ipoTracker": "IPO追踪",
+    "unicorns": "独角兽追踪",
+    "allStartups": "所有融资事件"
+  },
+  "signal": {
+    "hot": "热门",
+    "watch": "关注",
+    "early": "早期"
+  },
+  "badge": {
+    "unicorn": "独角兽",
+    "ipo": "IPO"
+  },
+  "footer": {
+    "visitors_today": "今日访客: {count}",
+    "visitors_total": "总访客: {count}",
+    "tagline": "免费初创企业融资数据和信号仪表板。"
+  },
+  "page": {
+    "startups": {
+      "title": "初创企业融资事件",
+      "description": "按金额、日期或行业浏览所有融资轮次。"
+    },
+    "sectors": {
+      "title": "行业",
+      "description": "探索2024-2025年按行业分类的初创企业融资。"
+    },
+    "investors": {
+      "title": "顶级投资者",
+      "description": "领先的风险投资公司及其2024年投资组合。"
+    },
+    "ipos": {
+      "title": "IPO追踪",
+      "description": "2024-2025年IPO及即将进行的公开募股。"
+    }
+  },
+  "kpi": {
+    "totalRounds": "本月总轮次",
+    "avgRoundSize": "平均融资规模",
+    "topSector": "顶级行业",
+    "unicorns": "活跃独角兽"
+  }
+}
