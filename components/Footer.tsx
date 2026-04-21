@@ -1,4 +1,18 @@
+"use client";
+import Link from "next/link";
+import { useParams } from "next/navigation";
+
 export default function Footer() {
+  const params = useParams();
+  const locale = (params?.locale as string) || "en";
+
+  const links = [
+    { label: "About", href: `/${locale}/about` },
+    { label: "How to Use", href: `/${locale}/how-to-use` },
+    { label: "Privacy Policy", href: `/${locale}/privacy` },
+    { label: "Terms of Service", href: `/${locale}/terms` },
+  ];
+
   return (
     <footer
       style={{ background: "#ede8f5", borderTop: "1px solid #ddd6fe" }}
@@ -25,8 +39,23 @@ export default function Footer() {
             <span>Data sourced from public reports</span>
           </div>
         </div>
-        <div className="mt-6 pt-4 border-t border-purple-200 text-center text-xs" style={{ color: "#9ca3af" }}>
-          © {new Date().getFullYear()} StartupSignalBoard. All data from public sources.
+
+        {/* Navigation links */}
+        <div className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2">
+          {links.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="text-xs hover:underline transition-colors"
+              style={{ color: "#7e22ce" }}
+            >
+              {link.label}
+            </Link>
+          ))}
+        </div>
+
+        <div className="mt-4 pt-4 border-t border-purple-200 text-center text-xs" style={{ color: "#9ca3af" }}>
+          © {new Date().getFullYear()} StartupSignalBoard. All data from public sources. Not investment advice.
         </div>
       </div>
     </footer>

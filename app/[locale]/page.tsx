@@ -9,6 +9,9 @@ import SectorChart from "../../components/SectorChart";
 import AdPlaceholder from "../../components/AdPlaceholder";
 import type { Metadata } from "next";
 
+import { AdsterraNativeBanner } from '@/components/ads/AdsterraNativeBanner';
+import { AdsterraDisplay } from '@/components/ads/AdsterraDisplay';
+
 export async function generateMetadata({
   params,
 }: {
@@ -258,6 +261,8 @@ export default async function HomePage({
           ))}
         </div>
       </section>
+      <AdsterraNativeBanner />
+      <AdsterraDisplay />
 
       {/* Ad display */}
       <div className="max-w-7xl mx-auto px-4 mt-12 flex justify-center">
